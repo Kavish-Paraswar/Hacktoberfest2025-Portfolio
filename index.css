@@ -432,14 +432,8 @@ svg {
   height: auto;
   text-align: center;
   margin-top: 20px;
-  /* Ensures image height adjusts proportionally */
 }
 
-/*  */
-/*  */
-
-/*  */
-/*  */
 .project {
   width: 100%;
   position: relative;
@@ -488,9 +482,7 @@ svg {
 
 .card {
   width: 100px;
-  /* Adjust width to make the card square */
   height: 100px;
-  /* Set height equal to width */
   padding: 10px;
   background-color: rgba(0, 0, 0, 0.087);
   border-radius: 10px;
@@ -499,23 +491,48 @@ svg {
   -webkit-box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
   box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
 }
+#skills .card {
+  width: 140px;          /* optional */
+  min-height: 160px;     /* let it grow if needed */
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  box-sizing: border-box;
+}
+
 
 .logo {
   width: 100%;
-  /* Set logo width to 100% of its container */
   height: 100%;
-  /* Set logo height to 100% of its container */
   margin: 0 auto 10px;
   display: block;
 }
 
 h3 {
   margin: 0;
-  font-size: 14px;
   color: #fff;
 }
 
+#skills .card .logo {
+  width: 80px;          
+  height: 80px;
+  object-fit: contain;   
+  flex: 0 0 auto;
+  margin: 0;
+}
 
+#skills .card h3 {
+  margin: 12px;
+  font-size: 1.08rem;
+  line-height: 1.2;
+  text-align: center;
+  white-space: normal; 
+  /* overflow: visible; */
+  word-break: break-word;
+}
 
 
 .proimg {
